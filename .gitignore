@@ -1,0 +1,12 @@
+node_modules/
+dist/
+build/node_modules/
+client/node_modules/
+client/dist/
+server/node_modules/
+logs/
+*.log
+.env
+*.env
+*.db
+*.db.backup_*

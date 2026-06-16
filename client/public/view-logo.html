@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOI Tech Logo</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            font-family: Arial, sans-serif;
+        }
+        .container {
+            text-align: center;
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+        }
+        .logo-display {
+            width: 256px;
+            height: 256px;
+            margin: 0 auto 20px;
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        img {
+            width: 100%;
+            height: 100%;
+        }
+        h1 {
+            color: #667eea;
+            margin: 20px 0 10px;
+        }
+        p {
+            color: #666;
+            margin: 10px 0;
+        }
+        .instructions {
+            background: #f0f0f0;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+            text-align: left;
+        }
+        .instructions h3 {
+            color: #667eea;
+            margin-top: 0;
+        }
+        .instructions ol {
+            margin: 10px 0;
+            padding-left: 20px;
+        }
+        .instructions li {
+            margin: 8px 0;
+            color: #333;
+        }
+        .button {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 8px;
+            text-decoration: none;
+            margin: 10px;
+            font-weight: bold;
+            transition: transform 0.2s;
+        }
+        .button:hover {
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo-display">
+            <img src="moi-tech-logo.svg" alt="MOI Tech Logo">
+        </div>
+        
+        <h1>MOI Tech Logo</h1>
+        <p>Gift Entry Management System</p>
+        
+        <div class="instructions">
+            <h3>📋 How to Use This Logo:</h3>
+            <ol>
+                <li>Right-click on the logo above</li>
+                <li>Select "Save image as..."</li>
+                <li>Save as PNG format</li>
+                <li>Go to: <a href="https://convertio.co/png-ico/" target="_blank">convertio.co/png-ico</a></li>
+                <li>Upload your PNG file</li>
+                <li>Download the converted .ico file</li>
+                <li>Rename it to: <strong>favicon.ico</strong></li>
+                <li>Save to: <strong>client\public\favicon.ico</strong></li>
+                <li>Run: <strong>ADD_CUSTOM_ICON.bat</strong></li>
+            </ol>
+        </div>
+        
+        <a href="https://convertio.co/png-ico/" target="_blank" class="button">
+            🔄 Convert to ICO
+        </a>
+        
+        <a href="https://convertio.co/svg-ico/" target="_blank" class="button">
+            🔄 Convert SVG to ICO
+        </a>
+    </div>
+</body>
+</html>

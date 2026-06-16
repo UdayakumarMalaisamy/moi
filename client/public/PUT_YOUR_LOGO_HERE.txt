@@ -1,0 +1,45 @@
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║              📁 PUT YOUR LOGO ICON HERE                      ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
+
+This folder is for your custom logo icon!
+
+
+═══════════════════════════════════════════════════════════════
+                    📋 WHAT TO DO
+═══════════════════════════════════════════════════════════════
+
+1. Convert your logo to .ico format
+   → Use: https://convertio.co/png-ico/
+
+2. Save the .ico file as: favicon.ico
+
+3. Put it in THIS folder (client/public/)
+
+4. Run: ADD_CUSTOM_ICON.bat (in main folder)
+
+5. Your shortcut will have your custom logo!
+
+
+═══════════════════════════════════════════════════════════════
+                    📄 FILE NAME MUST BE
+═══════════════════════════════════════════════════════════════
+
+favicon.ico
+
+(Exactly this name, all lowercase)
+
+
+═══════════════════════════════════════════════════════════════
+                    📚 FULL GUIDE
+═══════════════════════════════════════════════════════════════
+
+Read: 🎨_ADD_LOGO_GUIDE.txt (in main folder)
+
+For complete step-by-step instructions!
+
+
+═══════════════════════════════════════════════════════════════

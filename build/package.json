@@ -1,0 +1,10 @@
+{
+  "name": "moi-tech-print-server",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "main": "print-server.js",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  }
+}
